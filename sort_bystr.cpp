@@ -20,7 +20,7 @@ void qsort_asc_helper(int* mass, int left, int right)
     if (i < right) qsort_asc_helper(mass, i, right);
 }
 
-void sort_bystr_asc(int* mass, int n)  // áûñòðàÿ ñîðòèðîâêà ïî âîçðàñòàíèþ
+void sort_bystr_asc(int* mass, int n)  // Ð±Ñ‹ÑÑ‚Ñ€Ð°Ñ ÑÐ¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ° Ð¿Ð¾ Ð²Ð¾Ð·Ñ€Ð°ÑÑ‚Ð°Ð½Ð¸ÑŽ
 {
     if (n > 1) qsort_asc_helper(mass, 0, n - 1);
 }
@@ -44,7 +44,7 @@ void qsort_desc_helper(int* mass, int left, int right)
     if (i < right) qsort_desc_helper(mass, i, right);
 }
 
-void sort_bystr_desc(int* mass, int n)  // áûñòðàÿ ñîðòèðîâêà ïî óáûâàíèþ
+void sort_bystr_desc(int* mass, int n)  // Ð±Ñ‹ÑÑ‚Ñ€Ð°Ñ ÑÐ¾Ñ€Ñ‚Ð¸Ñ€Ð¾Ð²ÐºÐ° Ð¿Ð¾ ÑƒÐ±Ñ‹Ð²Ð°Ð½Ð¸ÑŽ
 {
     if (n > 1) qsort_desc_helper(mass, 0, n - 1);
 }

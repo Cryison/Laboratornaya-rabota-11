@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-void pr_obmen_asc(int* mass, int n)  // сортировка простой обмен по возрастанию
+void pr_obmen_asc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РїСЂРѕСЃС‚РѕР№ РѕР±РјРµРЅ РїРѕ РІРѕР·СЂР°СЃС‚Р°РЅРёСЋ
 {
     for (int i = 0; i < n - 1; i++) {
         for (int j = 0; j < n - i - 1; j++) {
@@ -14,7 +14,7 @@ void pr_obmen_asc(int* mass, int n)  // сортировка простой обмен по возрастанию
     }
 }
 
-void pr_obmen_desc(int* mass, int n)  // сортировка простой обмен по убыванию
+void pr_obmen_desc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РїСЂРѕСЃС‚РѕР№ РѕР±РјРµРЅ РїРѕ СѓР±С‹РІР°РЅРёСЋ
 {
     for (int i = 0; i < n - 1; i++) {
         for (int j = 0; j < n - i - 1; j++) {

@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-void pr_vst_asc(int* mass, int n)  // сортировка простые вставки по возрастанию
+void pr_vst_asc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РїСЂРѕСЃС‚С‹Рµ РІСЃС‚Р°РІРєРё РїРѕ РІРѕР·СЂР°СЃС‚Р°РЅРёСЋ
 {
     for (int i = 1; i < n; i++) {
         int key = mass[i];
@@ -14,7 +14,7 @@ void pr_vst_asc(int* mass, int n)  // сортировка простые вставки по возрастанию
     }
 }
 
-void pr_vst_desc(int* mass, int n)  // сортировка простые вставки по убыванию
+void pr_vst_desc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РїСЂРѕСЃС‚С‹Рµ РІСЃС‚Р°РІРєРё РїРѕ СѓР±С‹РІР°РЅРёСЋ
 {
     for (int i = 1; i < n; i++) {
         int key = mass[i];

@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-void pr_vybor_asc(int* mass, int n)  // сортировка простой выбор по возрастанию
+void pr_vybor_asc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РїСЂРѕСЃС‚РѕР№ РІС‹Р±РѕСЂ РїРѕ РІРѕР·СЂР°СЃС‚Р°РЅРёСЋ
 {
     for (int i = 0; i < n - 1; i++) {
         int min_idx = i;
@@ -16,7 +16,7 @@ void pr_vybor_asc(int* mass, int n)  // сортировка простой выбор по возрастанию
     }
 }
 
-void pr_vybor_desc(int* mass, int n)  // сортировка простой выбор по убыванию
+void pr_vybor_desc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РїСЂРѕСЃС‚РѕР№ РІС‹Р±РѕСЂ РїРѕ СѓР±С‹РІР°РЅРёСЋ
 {
     for (int i = 0; i < n - 1; i++) {
         int max_idx = i;

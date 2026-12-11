@@ -18,7 +18,7 @@ void heapify_asc(int* mass, int n, int i)
     }
 }
 
-void sort_piram_asc(int* mass, int n)  // пирамидальная сортировка по возрастанию
+void sort_piram_asc(int* mass, int n)  // РїРёСЂР°РјРёРґР°Р»СЊРЅР°СЏ СЃРѕСЂС‚РёСЂРѕРІРєР° РїРѕ РІРѕР·СЂР°СЃС‚Р°РЅРёСЋ
 {
     for (int i = n / 2 - 1; i >= 0; i--) heapify_asc(mass, n, i);
     for (int i = n - 1; i > 0; i--) {
@@ -46,7 +46,7 @@ void heapify_desc(int* mass, int n, int i)
     }
 }
 
-void sort_piram_desc(int* mass, int n)  // пирамидальная сортировка по убыванию
+void sort_piram_desc(int* mass, int n)  // РїРёСЂР°РјРёРґР°Р»СЊРЅР°СЏ СЃРѕСЂС‚РёСЂРѕРІРєР° РїРѕ СѓР±С‹РІР°РЅРёСЋ
 {
     for (int i = n / 2 - 1; i >= 0; i--) heapify_desc(mass, n, i);
     for (int i = n - 1; i > 0; i--) {

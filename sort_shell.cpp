@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-void sort_shell_asc(int* mass, int n)  // сортировка Шелла по возрастанию
+void sort_shell_asc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РЁРµР»Р»Р° РїРѕ РІРѕР·СЂР°СЃС‚Р°РЅРёСЋ
 {
     for (int gap = n / 2; gap > 0; gap /= 2) {
         for (int i = gap; i < n; i++) {
@@ -15,7 +15,7 @@ void sort_shell_asc(int* mass, int n)  // сортировка Шелла по возрастанию
     }
 }
 
-void sort_shell_desc(int* mass, int n)  // сортировка Шелла по убыванию
+void sort_shell_desc(int* mass, int n)  // СЃРѕСЂС‚РёСЂРѕРІРєР° РЁРµР»Р»Р° РїРѕ СѓР±С‹РІР°РЅРёСЋ
 {
     for (int gap = n / 2; gap > 0; gap /= 2) {
         for (int i = gap; i < n; i++) {
